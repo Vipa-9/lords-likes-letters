@@ -1,0 +1,73 @@
+/* Theme : Le Cercle de Bloomsbury */
+:root{
+  --bg:#36433a;
+  --paper:#f4eee2;
+  --paper2:#ebe2d0;
+  --ink:#2e2b28;
+  --ink-soft:#5a544c;
+  --accent:#b8862f;
+  --accent-soft:#d9bf8a;
+  --accent2:#6f8466;
+  --line:#ddd2bd;
+  --frame:#d9bf8a;
+  --muted:#8d8371;
+  --head-bg:#f4eee2;
+  --head-ink:#2e2b28;
+  --head-title:#2e2b28;
+  --nav-bg:#ebe2d0;
+  --f-body:'EB Garamond',Garamond,serif;
+  --f-head:'IM Fell English',serif;
+  --f-title:'IM Fell English',serif;
+  --f-script:'IM Fell English',serif;
+  --f-meta:'Inter',sans-serif;
+  --f-nav:'IM Fell English',serif;
+  --f-quote:'IM Fell English',serif;
+  --title-weight:400;
+  --title-track:0;
+  --kicker-style:normal;
+  --kicker-track:4px;
+  --kicker-case:uppercase;
+  --script-size:21px;
+  --nav-size:17px;
+  --nav-track:0;
+  --nav-case:none;
+  --num-style:italic;
+  --h2-weight:400;
+  --h2-track:0;
+  --h2-case:none;
+  --h3-style:italic;
+  --h3-weight:400;
+  --h3-track:0;
+  --h3-case:none;
+  --dt-style:italic;
+  --dt-track:0;
+  --dt-case:none;
+}
+body{font-size:18px}
+header{position:relative;overflow:hidden;background:
+ radial-gradient(circle at 92% 18%,rgba(201,143,134,.35) 0 60px,transparent 61px),
+ radial-gradient(circle at 84% 70%,rgba(111,132,102,.30) 0 44px,transparent 45px),
+ radial-gradient(circle at 97% 85%,rgba(184,134,47,.28) 0 30px,transparent 31px),
+ repeating-linear-gradient(115deg,transparent 0 22px,rgba(184,134,47,.06) 22px 24px),#f4eee2;border-bottom:1px solid var(--line)}
+.kicker{font-family:'Inter',sans-serif;font-size:11px;color:#6f8466}
+h1{font-size:48px}
+.hand{font-style:italic;color:#b8862f}
+.mono{width:80px;height:80px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'IM Fell English',serif;font-size:46px;color:#f4eee2;background:#6f8466;box-shadow:0 0 0 4px #f4eee2,0 0 0 5px #b8862f}
+h2{font-size:32px}
+dt{font-size:18px}
+.epi{margin:4px 0 28px;padding:18px 26px;border-left:3px solid var(--accent);background:var(--paper2);font-family:'IM Fell English',serif;font-style:italic;font-size:20px;line-height:1.45}
+.epi span{display:block;margin-top:8px;font-family:'Inter',sans-serif;font-style:normal;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--accent2)}
+.tier{margin:0 0 20px;padding:16px 22px;background:var(--paper2);border:1px solid var(--line)}
+.tier h4{font-family:'IM Fell English',serif;font-weight:400;font-size:21px;color:var(--ink)}
+.tier .sub{font-style:italic;color:var(--ink-soft);font-size:16px;margin-bottom:6px}
+.tier ul{list-style:none}.tier li{padding-left:18px;position:relative}
+.tier li::before{content:"";position:absolute;left:2px;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.tier li.open{color:var(--muted);font-style:italic}
+.bridge{display:grid;grid-template-columns:1fr auto 1fr;gap:18px;align-items:stretch;margin:10px 0 26px}
+.bridge .side{padding:18px 20px;border:1px solid var(--line);background:var(--paper2)}
+.bridge .side b{display:block;font-family:'IM Fell English',serif;font-weight:400;font-size:22px;margin-bottom:2px}
+.bridge .side small{display:block;font-family:'Inter',sans-serif;font-size:10.5px;letter-spacing:3px;text-transform:uppercase;color:var(--accent2);margin-bottom:8px}
+.bridge .side p{font-size:16px;text-align:left;margin:0}
+.bridge .mid{display:flex;align-items:center;justify-content:center;font-family:'IM Fell English',serif;font-style:italic;color:var(--accent);font-size:15px;writing-mode:vertical-rl;transform:rotate(180deg)}
+.note{font-family:'Inter',sans-serif;font-size:12.5px;color:var(--ink-soft);background:#f8f4ec;border:1px dashed var(--accent-soft);padding:12px 16px;margin:6px 0 20px}
+@media (max-width:700px){.bridge{grid-template-columns:1fr}.bridge .mid{writing-mode:horizontal-tb;transform:none;justify-content:center}}
