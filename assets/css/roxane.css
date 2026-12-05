@@ -1,0 +1,74 @@
+/* Theme : Lady Roxane Howard */
+:root{
+  --bg:#151515;
+  --paper:#fbfaf8;
+  --paper2:#f1efeb;
+  --ink:#111111;
+  --ink-soft:#555555;
+  --accent:#c1121f;
+  --accent-soft:#e5a3a8;
+  --accent2:#111111;
+  --line:#e0ddd8;
+  --frame:#111111;
+  --muted:#8a8a8a;
+  --head-bg:#111111;
+  --head-ink:#fbfaf8;
+  --head-title:#fbfaf8;
+  --nav-bg:#fbfaf8;
+  --f-body:'Inter',Helvetica,Arial,sans-serif;
+  --f-head:'Bodoni Moda',Didot,serif;
+  --f-title:'Bodoni Moda',Didot,serif;
+  --f-script:'Bodoni Moda',serif;
+  --f-meta:'Inter',sans-serif;
+  --f-nav:'Inter',sans-serif;
+  --f-quote:'Bodoni Moda',serif;
+  --title-weight:400;
+  --title-track:0;
+  --kicker-style:normal;
+  --kicker-track:4px;
+  --kicker-case:uppercase;
+  --script-size:22px;
+  --nav-size:12px;
+  --nav-track:3px;
+  --nav-case:uppercase;
+  --num-style:normal;
+  --h2-weight:400;
+  --h2-track:0;
+  --h2-case:none;
+  --h3-style:normal;
+  --h3-weight:600;
+  --h3-track:3px;
+  --h3-case:uppercase;
+  --dt-style:normal;
+  --dt-track:2.5px;
+  --dt-case:uppercase;
+}
+body{font-size:15.5px;line-height:1.7;font-weight:300}
+.book{box-shadow:none}
+header{grid-template-columns:auto 1fr}
+.mast{font-family:'Bodoni Moda',serif;font-weight:700;font-size:58px;line-height:.8;letter-spacing:-1px;color:#fbfaf8;writing-mode:vertical-rl;transform:rotate(180deg);border-left:3px solid #c1121f;padding-left:10px}
+.seal{width:auto;height:auto}
+h1{font-size:52px;font-style:italic}
+h2{font-size:38px;font-style:italic;line-height:1.05}
+h3{font-family:'Inter',sans-serif;font-size:12px;color:#c1121f}
+dt{font-family:'Inter',sans-serif;font-size:11px;padding-top:4px;font-weight:600}
+dd{border-bottom:1px solid var(--line)}
+p.drop::first-letter{font-family:'Bodoni Moda',serif;font-weight:700;font-size:70px;color:#111}
+.card{border-left:3px solid #111}
+.card .who{font-family:'Bodoni Moda',serif;font-size:22px;font-weight:400;font-style:italic}
+.card .who i{font-family:'Inter',sans-serif;font-style:normal;font-size:10.5px;letter-spacing:3px;text-transform:uppercase;color:#c1121f}
+.card.feature{background:#111;color:#fbfaf8;border:none}
+.card.feature .who{color:#fbfaf8}
+.card.feature p{color:#ddd}
+blockquote{font-size:34px;font-weight:400;line-height:1.15;border:none;padding:10px 20px}
+blockquote::before{display:none}
+blockquote cite{font-family:'Inter',sans-serif;font-size:11px;color:#c1121f}
+.chapter{font-family:'Inter',sans-serif;font-weight:600;font-size:11px;color:#c1121f}
+.duo b{font-family:'Inter',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#c1121f}
+.hand{font-style:italic;color:#e5a3a8}
+.cover{background:#111;color:#fbfaf8;padding:28px 30px;margin:0 0 26px;display:grid;grid-template-columns:1fr auto;align-items:end;gap:20px;border-bottom:4px solid #c1121f}
+.cover .big{font-family:'Bodoni Moda',serif;font-weight:700;font-size:86px;line-height:.8;letter-spacing:-2px}
+.cover .lines{font-family:'Inter',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;text-align:right;line-height:2;color:#bbb}
+.cover .lines b{color:#c1121f;font-weight:600}
+nav button.on{border-bottom-width:3px}
+@media (max-width:700px){.mast{display:none}.cover .big{font-size:56px}.cover{grid-template-columns:1fr}.cover .lines{text-align:left}}

@@ -1,0 +1,46 @@
+/* Theme : Lady Sabrina Cavendish */
+:root{
+  --bg:#1c2a22;
+  --paper:#f4efe4;
+  --paper2:#ebe3d2;
+  --ink:#1f2a24;
+  --ink-soft:#4d5a50;
+  --accent:#a8843f;
+  --accent-soft:#cbb27a;
+  --accent2:#6b1f2a;
+  --line:#d9ccb1;
+  --frame:#cbb27a;
+  --muted:#b9a98a;
+  --head-bg:linear-gradient(135deg,#1f3a2e,#2b4a3a);
+  --head-ink:#f4efe4;
+  --head-title:#f4efe4;
+  --nav-bg:#efe8da;
+  --f-body:'Cormorant Garamond',Garamond,serif;
+  --f-head:'Cinzel',serif;
+  --f-title:'Cinzel',serif;
+  --f-script:'EB Garamond',serif;
+  --f-meta:'Cinzel',serif;
+  --f-nav:'Cinzel',serif;
+  --f-quote:'Cormorant Garamond',serif;
+  --title-weight:400;
+  --title-track:2px;
+  --kicker-style:normal;
+  --kicker-track:3px;
+  --kicker-case:uppercase;
+  --script-size:22px;
+  --nav-size:13px;
+  --nav-track:1.5px;
+  --nav-case:uppercase;
+  --num-style:normal;
+  --h2-weight:400;
+  --h2-track:2px;
+  --h2-case:uppercase;
+  --h3-style:italic;
+  --h3-weight:400;
+  --h3-track:0;
+  --h3-case:none;
+  --dt-style:normal;
+  --dt-track:1px;
+  --dt-case:uppercase;
+}
+.hand{color:#cbb27a!important}body{font-size:18px}h1{font-size:40px}h3{font-family:'EB Garamond',serif;font-size:21px}dt{font-size:12.5px;padding-top:5px}.meta{color:#cbb27a}.kicker{color:#cbb27a}.card .who{font-family:'Cormorant Garamond',serif;font-size:21px}.chapter{font-family:'Cinzel',serif}h2{font-size:24px}

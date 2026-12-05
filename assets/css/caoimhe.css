@@ -1,0 +1,46 @@
+/* Theme : Caoimhe Fitzgerald */
+:root{
+  --bg:#0e0f0e;
+  --paper:#161816;
+  --paper2:#1e211e;
+  --ink:#ece4d4;
+  --ink-soft:#b9ae98;
+  --accent:#c98b3c;
+  --accent-soft:#6d5634;
+  --accent2:#7fa58a;
+  --line:#2f342f;
+  --frame:#3a3a30;
+  --muted:#7d766a;
+  --head-bg:linear-gradient(180deg,#121412,#161816);
+  --head-ink:#ece4d4;
+  --head-title:#f3ead8;
+  --nav-bg:#131513;
+  --f-body:'Lora',Georgia,serif;
+  --f-head:'Oswald',sans-serif;
+  --f-title:'Oswald',sans-serif;
+  --f-script:'Lora',serif;
+  --f-meta:'Oswald',sans-serif;
+  --f-nav:'Oswald',sans-serif;
+  --f-quote:'Lora',serif;
+  --title-weight:400;
+  --title-track:1px;
+  --kicker-style:normal;
+  --kicker-track:3px;
+  --kicker-case:uppercase;
+  --script-size:19px;
+  --nav-size:14px;
+  --nav-track:2px;
+  --nav-case:uppercase;
+  --num-style:normal;
+  --h2-weight:400;
+  --h2-track:1.5px;
+  --h2-case:uppercase;
+  --h3-style:normal;
+  --h3-weight:400;
+  --h3-track:2px;
+  --h3-case:uppercase;
+  --dt-style:normal;
+  --dt-track:2px;
+  --dt-case:uppercase;
+}
+body{font-size:16.5px}h1{font-size:46px;text-transform:uppercase}h3{font-size:16px}dt{font-size:13px;padding-top:4px}.card .who{font-family:'Lora',serif;font-size:19px}.card .who i{font-family:'Oswald',sans-serif;font-style:normal;letter-spacing:2px;text-transform:uppercase;font-size:12px}p.drop::first-letter{font-family:'Oswald',sans-serif}blockquote{font-size:20px}.hand{font-style:italic}
