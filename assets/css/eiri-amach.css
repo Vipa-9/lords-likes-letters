@@ -1,0 +1,63 @@
+/* Theme : Éirí Amach */
+:root{
+  --bg:#070908;
+  --paper:#101311;
+  --paper2:#171b18;
+  --ink:#e8e2d4;
+  --ink-soft:#b3ab9a;
+  --accent:#d9822b;
+  --accent-soft:#5a4127;
+  --accent2:#5f9a6b;
+  --line:#252b27;
+  --frame:#2a322c;
+  --muted:#7a7468;
+  --head-bg:linear-gradient(180deg,#0c0f0d,#101311);
+  --head-ink:#e8e2d4;
+  --head-title:#f2ecdf;
+  --nav-bg:#0d100e;
+  --f-body:'Lora',Georgia,serif;
+  --f-head:'Oswald',sans-serif;
+  --f-title:'Oswald',sans-serif;
+  --f-script:'Special Elite',monospace;
+  --f-meta:'Oswald',sans-serif;
+  --f-nav:'Oswald',sans-serif;
+  --f-quote:'Special Elite',monospace;
+  --title-weight:500;
+  --title-track:3px;
+  --kicker-style:normal;
+  --kicker-track:3px;
+  --kicker-case:uppercase;
+  --script-size:19px;
+  --nav-size:14px;
+  --nav-track:2px;
+  --nav-case:uppercase;
+  --num-style:normal;
+  --h2-weight:400;
+  --h2-track:1.5px;
+  --h2-case:uppercase;
+  --h3-style:normal;
+  --h3-weight:400;
+  --h3-track:2px;
+  --h3-case:uppercase;
+  --dt-style:normal;
+  --dt-track:2px;
+  --dt-case:uppercase;
+}
+body{font-size:16.5px}
+.book{background-image:linear-gradient(90deg,rgba(95,154,107,.07) 0 33%,transparent 33% 67%,rgba(217,130,43,.06) 67%)}
+h1{font-size:50px;text-transform:uppercase}
+.hand{color:#d9822b}
+h3{font-size:15px}
+p.drop::first-letter{font-family:'Oswald',sans-serif}
+.sms{max-width:620px;margin:6px auto 30px;background:#0a0c0b;border:1px solid #2a322c;border-radius:14px;padding:18px 22px 22px;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.sms .from{display:flex;justify-content:space-between;font-family:'Oswald',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#7a7468;border-bottom:1px solid #1e2420;padding-bottom:10px;margin-bottom:14px}
+.sms .from b{color:#d9822b;font-weight:400}
+.sms .bubble{background:#1a201c;border-radius:16px 16px 16px 4px;padding:16px 18px;font-family:'Special Elite',monospace;font-size:16.5px;line-height:1.6;color:#e8e2d4}
+.sms .bubble p{text-align:left;margin:0 0 10px}.sms .bubble p:last-child{margin:0}
+.duo div{background:var(--paper2)}
+.duo .legal b{color:#5f9a6b}.duo .army b{color:#d9822b}
+.card .who{font-family:'Lora',serif}
+.card .who i{font-family:'Oswald',sans-serif;font-style:normal;font-size:11.5px;letter-spacing:2px;text-transform:uppercase}
+.warn{border:1px solid #5a4127;background:rgba(217,130,43,.06);padding:16px 20px;margin:18px 0}
+.warn b{font-family:'Oswald',sans-serif;font-weight:400;letter-spacing:2px;text-transform:uppercase;color:#d9822b;display:block;margin-bottom:6px}
+.warn p{margin:0;text-align:left}
