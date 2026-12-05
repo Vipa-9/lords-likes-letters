@@ -61,3 +61,18 @@ p.drop::first-letter{font-family:'Oswald',sans-serif}
 .warn{border:1px solid #5a4127;background:rgba(217,130,43,.06);padding:16px 20px;margin:18px 0}
 .warn b{font-family:'Oswald',sans-serif;font-weight:400;letter-spacing:2px;text-transform:uppercase;color:#d9822b;display:block;margin-bottom:6px}
 .warn p{margin:0;text-align:left}
+.tl{position:relative;margin:10px 0 0;padding-left:4px}
+.tl::before{content:"";position:absolute;left:104px;top:8px;bottom:8px;width:1px;background:linear-gradient(#5f9a6b,#e8e2d4 50%,#d9822b)}
+.ev{display:grid;grid-template-columns:92px 1fr;gap:32px;margin-bottom:38px;position:relative}
+.ev::before{content:"";position:absolute;left:96px;top:10px;width:9px;height:9px;border-radius:50%;background:#d9822b;box-shadow:0 0 0 4px #101311}
+.ev .when{text-align:right;padding-top:2px}
+.ev .when b{display:block;font-family:'Oswald',sans-serif;font-weight:500;font-size:22px;letter-spacing:1px;color:#f2ecdf;text-transform:uppercase}
+.ev .when span{font-family:'Oswald',sans-serif;font-size:12px;letter-spacing:1.5px;color:#7a7468}
+.ev h4{font-family:'Oswald',sans-serif;font-weight:400;font-size:22px;letter-spacing:1px;text-transform:uppercase;color:#f2ecdf;margin:4px 0 10px}
+.tag{display:inline-block;font-family:'Oswald',sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;padding:3px 9px;border:1px solid #d9822b;color:#d9822b}
+.tag.red{border-color:#c0392b;color:#e06a5c}.tag.green{border-color:#5f9a6b;color:#7fbf8b}
+.ev video{display:block;width:100%;max-width:640px;margin:6px 0 16px;border:1px solid #2a322c;background:#000}
+.clip{display:inline-flex;align-items:center;gap:14px;margin-top:4px;padding:8px 14px 8px 8px;border:1px solid #2a322c;background:#0c0f0d;color:#b3ab9a;text-decoration:none;font-family:'Oswald',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;transition:border-color .2s,color .2s}
+.clip:hover{border-color:#d9822b;color:#e8e2d4}
+.clip img{width:64px;height:84px;object-fit:cover;object-position:top;border:1px solid #2a322c}
+@media (max-width:700px){.tl::before,.ev::before{display:none}.ev{grid-template-columns:1fr;gap:6px}.ev .when{text-align:left}}
