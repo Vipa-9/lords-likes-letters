@@ -116,6 +116,23 @@ footer{padding:10px 48px 16px;display:flex;justify-content:space-between;font-fa
 footer a.back{color:inherit;text-decoration:none}
 footer a.back:hover{color:var(--gold)}
 
+/* ---------- onglet Scènes : frise ---------- */
+.tl{position:relative;margin:10px 0 0;padding-left:4px}
+.tl::before{content:"";position:absolute;left:104px;top:8px;bottom:8px;width:1px;background:var(--gold-soft)}
+.ev{display:grid;grid-template-columns:92px 1fr;gap:32px;margin-bottom:38px;position:relative}
+.ev::before{content:"";position:absolute;left:96px;top:10px;width:9px;height:9px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px var(--paper)}
+.ev .when{text-align:right;padding-top:2px}
+.ev .when b{display:block;font-family:"IM Fell English",serif;font-weight:500;font-size:20px;color:var(--ink)}
+.ev .when span{font-family:"Cormorant Garamond",serif;font-size:12px;letter-spacing:1px;color:#8a7f6c}
+.ev h4{font-family:"IM Fell English",serif;font-weight:400;font-size:22px;color:var(--ink);margin:4px 0 4px}
+.ev .with{font-family:"Cormorant Garamond",serif;font-size:12.5px;letter-spacing:1px;color:var(--blue);margin-bottom:10px}
+.tag{display:inline-block;font-family:"Cormorant Garamond",serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;padding:3px 9px;border:1px solid var(--gold);color:var(--gold)}
+.keep{background:var(--paper2);border:1px solid var(--line);border-left:3px solid var(--gold);padding:14px 18px;margin-top:6px}
+.keep b{display:block;font-family:"Cormorant Garamond",serif;font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+.keep ul.list{margin:0}.keep ul.list li{margin-bottom:6px}
+.empty{border:1px dashed var(--gold-soft);background:var(--paper2);padding:22px 24px;text-align:center;font-style:italic;color:var(--ink-soft)}
+@media (max-width:700px){.tl::before,.ev::before{display:none}.ev{grid-template-columns:1fr;gap:6px}.ev .when{text-align:left}}
+
 /* ---------- téléphone : page qui défile, en-tête compact, onglets collants ---------- */
 @media (max-width:700px){
   html,body{height:auto}

@@ -52,6 +52,23 @@ footer{padding:9px 40px 14px;display:flex;justify-content:space-between;font-fam
 footer a.back{color:inherit;text-decoration:none}
 footer a.back:hover{color:var(--accent)}
 
+/* ---------- onglet Scènes : frise ---------- */
+.tl{position:relative;margin:10px 0 0;padding-left:4px}
+.tl::before{content:"";position:absolute;left:104px;top:8px;bottom:8px;width:1px;background:var(--accent-soft)}
+.ev{display:grid;grid-template-columns:92px 1fr;gap:32px;margin-bottom:38px;position:relative}
+.ev::before{content:"";position:absolute;left:96px;top:10px;width:9px;height:9px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--paper)}
+.ev .when{text-align:right;padding-top:2px}
+.ev .when b{display:block;font-family:var(--f-head);font-weight:500;font-size:20px;color:var(--ink)}
+.ev .when span{font-family:var(--f-meta);font-size:12px;letter-spacing:1px;color:var(--muted)}
+.ev h4{font-family:var(--f-head);font-weight:400;font-size:22px;color:var(--ink);margin:4px 0 4px}
+.ev .with{font-family:var(--f-meta);font-size:12.5px;letter-spacing:1px;color:var(--accent2);margin-bottom:10px}
+.tag{display:inline-block;font-family:var(--f-meta);font-size:11px;letter-spacing:2px;text-transform:uppercase;padding:3px 9px;border:1px solid var(--accent);color:var(--accent)}
+.keep{background:var(--paper2);border:1px solid var(--line);border-left:3px solid var(--accent);padding:14px 18px;margin-top:6px}
+.keep b{display:block;font-family:var(--f-meta);font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+.keep ul.list{margin:0}.keep ul.list li{margin-bottom:6px}
+.empty{border:1px dashed var(--accent-soft);background:var(--paper2);padding:22px 24px;text-align:center;font-style:italic;color:var(--ink-soft)}
+@media (max-width:700px){.tl::before,.ev::before{display:none}.ev{grid-template-columns:1fr;gap:6px}.ev .when{text-align:left}}
+
 /* ---------- téléphone : page qui défile, en-tête compact, onglets collants ---------- */
 @media (max-width:700px){
   html,body{height:auto}
