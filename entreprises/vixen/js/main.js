@@ -1,28 +1,20 @@
-// VIXEN : navigation entre les onglets
+// VIXEN : date du jour et inscription à la lettre
 (function () {
-  const buttons = document.querySelectorAll("nav button[data-t]");
-  const sections = document.querySelectorAll("main section");
-  const nav = document.querySelector("nav");
-
-  function show(id, fromClick) {
-    const target = document.getElementById(id);
-    if (!target) return;
-    buttons.forEach((b) => b.classList.toggle("on", b.dataset.t === id));
-    sections.forEach((s) => s.classList.toggle("on", s === target));
-    if (fromClick && nav) {
-      const top = nav.offsetTop;
-      if (window.scrollY > top) window.scrollTo({ top: top, behavior: "instant" });
-    }
-    const active = nav && nav.querySelector("button.on");
-    if (active) active.scrollIntoView({ block: "nearest", inline: "center" });
+  const today = document.getElementById("today");
+  if (today) {
+    const d = new Date();
+    const txt = d.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+    today.textContent = "Londres · " + txt;
   }
 
-  buttons.forEach((b) =>
-    b.addEventListener("click", () => {
-      show(b.dataset.t, true);
-      history.replaceState(null, "", "#" + b.dataset.t);
-    })
-  );
-
-  if (location.hash) show(location.hash.slice(1), false);
+  const form = document.getElementById("nl");
+  if (form) {
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const input = form.querySelector("input");
+      if (!input.value) return;
+      form.querySelector(".ok").hidden = false;
+      input.value = "";
+    });
+  }
 })();

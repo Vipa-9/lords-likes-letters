@@ -1,102 +1,190 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VIXEN · Le magazine</title>
+<title>VIXEN · Haute couture &amp; contre-culture</title>
+<meta name="description" content="VIXEN, le trimestriel londonien de la mode, de l'art et de la contre-culture.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,700;0,6..96,900;1,6..96,400;1,6..96,700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 <script src="js/main.js" defer></script>
 </head>
 <body>
-<div class="book">
 
-<header>
-  <div class="kicker">Lords, Likes &amp; Letters · Médias</div>
-  <h1>VIXEN</h1>
-  <div class="sub">Haute couture &amp; contre-culture <span>·</span> Trimestriel <span>·</span> Londres</div>
+<div class="topbar">
+  <span>Le numéro <b>Hiver 2026</b> est en kiosque</span>
+  <a href="#abonnement">S'abonner →</a>
+</div>
+
+<header class="site">
+  <div class="date" id="today">Londres</div>
+  <a class="logo" href="#top" id="top">VIXEN</a>
+  <div class="motto">Haute couture · Contre-culture · Aucune complaisance</div>
+  <nav>
+    <a href="#une">Le numéro</a>
+    <a href="#mode">Mode</a>
+    <a href="#culture">Culture</a>
+    <a href="#societe">Société</a>
+    <a href="#nuit">La nuit</a>
+    <a href="#edito">L'édito</a>
+  </nav>
 </header>
-
-<nav>
-  <button class="on" data-t="magazine"><span>01</span>Le magazine</button>
-  <button data-t="unes"><span>02</span>Les unes</button>
-  <button data-t="redaction"><span>03</span>La rédaction</button>
-</nav>
 
 <main>
 
-<!-- 01. LE MAGAZINE -->
-<section id="magazine" class="on">
-  <h2>Le magazine</h2>
-  <div class="rule"></div>
-  <p class="lead">Quand Lady Roxane Howard rachète les parts d'un vieux magazine culturel moribond, à vingt-deux ans et avec son propre fonds de fiducie, personne ne lui donne une saison. Quelques années plus tard, VIXEN est la bête noire des attachés de presse et le baromètre incontesté de l'influence en Grande-Bretagne.</p>
-  <p>Le succès n'a rien eu de fulgurant. Il s'est construit numéro après numéro, par un travail de sape méthodique : transformer une revue poussiéreuse en média hybride ultra-pointu, où les codes de la haute couture traditionnelle croisent la subversion brute des squats londoniens. Un défilé de Mayfair et une performance dans un entrepôt de l'Est se partagent la même double page, et ce n'est jamais un hasard.</p>
-  <p>VIXEN, ce sont aussi des enquêtes percutantes sur les coulisses de la haute société, des partis pris artistiques radicaux et une ligne éditoriale sans concession, qui n'hésite pas à épingler les hypocrisies de l'élite. On l'invite partout par peur de froisser le magazine ; on le lit en cachette dans les salons qui le méprisent.</p>
-
-  <dl class="facts">
-    <dt>Direction</dt><dd>Lady Roxane Howard, comtesse de Suffolk, rédactrice en chef et directrice artistique</dd>
-    <dt>Périodicité</dt><dd>Trimestriel</dd>
-    <dt>Ligne</dt><dd>Mode, art, contre-culture et coulisses de la haute société</dd>
-    <dt>Signe distinctif</dt><dd>Brise les codes du masculin et du féminin, choque visuellement, mais ne tombe jamais dans le kitsch</dd>
-  </dl>
-
-  <blockquote>« La gazette de caniveau Vixen. »<cite>Lady Velvet, chronique du 11 novembre 2026</cite></blockquote>
-  <p class="note">La rédaction a fait encadrer la citation.</p>
-</section>
-
-<!-- 02. LES UNES -->
-<section id="unes">
-  <h2>Les unes</h2>
-  <div class="rule"></div>
-  <p class="intro">Les couvertures de VIXEN, de la plus récente à la plus ancienne.</p>
-
-  <article class="issue">
-    <figure class="cover" aria-label="Couverture de VIXEN avec Luke Harrison">
-      <div class="photo"><img src="img/une-luke-harrison.jpg" alt="Luke Harrison, bras ouverts devant les rideaux de la suite, veste blanche à revers noirs et fleur rose pâle au col"></div>
-      <div class="mast">VIXEN</div>
-      <div class="issue-line"><span>Hiver 2026</span>Mode · Art · Contre-culture<span>£12</span></div>
-      <ul class="lines">
-        <li><b>Exclusif</b>Le shooting du Ritz</li>
-        <li><b>Soho après minuit</b>Les squats qui habillent Mayfair</li>
-      </ul>
-      <div class="star">
-        <span class="tag">L'homme en blanc</span>
-        <span class="name">Luke<br>Harrison</span>
-        <span class="dek">Une fleur au col, et rien à prouver</span>
-      </div>
-    </figure>
-
-    <div class="issue-text">
-      <div class="when">Hiver 2026</div>
-      <h3>Luke Harrison, l'homme en blanc</h3>
-      <p>Pour ce numéro, la rédaction a privatisé la suite Arlington du Ritz de Londres et les chambres voisines, transformées en loges pour la journée. Le 16 septembre 2026, vers 10h, Lady Roxane Howard s'est déplacée en personne, ce qu'elle ne fait que pour les personnalités qui en valent la peine.</p>
-      <p>Luke Harrison était déjà là, ponctuel, et il pose dans une veste blanche croisée à revers noirs, une chemise blanche et un pantalon noir. Il porte une grande fleur rose pâle au col et une autre, plus petite, à la taille. Il a l'aisance de quelqu'un qui a fait cela toute sa vie.</p>
-      <p>Roxane lui avait promis la une. Elle a tenu parole.</p>
-      <a class="more" href="../../fiches/roxane.html#scenes">La scène du shooting →</a>
+<!-- LA UNE -->
+<section class="hero" id="une">
+  <figure class="cover" aria-label="Couverture de VIXEN, Hiver 2026">
+    <div class="photo"><img src="img/une-luke-harrison.jpg" alt="Luke Harrison, bras ouverts devant les rideaux de la suite, veste blanche à revers noirs et fleur rose pâle au col"></div>
+    <div class="mast">VIXEN</div>
+    <div class="issue-line"><span>Hiver 2026</span>Mode · Art · Contre-culture<span>£12</span></div>
+    <ul class="lines">
+      <li><b>Exclusif</b>Le shooting du Ritz</li>
+      <li><b>Soho après minuit</b>Les squats qui habillent Mayfair</li>
+    </ul>
+    <div class="star">
+      <span class="tag">L'homme en blanc</span>
+      <span class="name">Luke<br>Harrison</span>
+      <span class="dek">Une fleur au col, et rien à prouver</span>
     </div>
-  </article>
+  </figure>
+
+  <div class="pitch">
+    <div class="kick">En couverture · Hiver 2026</div>
+    <h1>Luke Harrison, l'homme en blanc</h1>
+    <p class="chapo">Une veste blanche à revers noirs, une pivoine au col et pas la moindre minute de retard. Pour notre numéro d'hiver, Luke Harrison a pris ses quartiers dans la suite Arlington du Ritz. Rencontre avec l'homme qui n'a rien à prouver, et qui le prouve.</p>
+    <a class="btn" href="#article">Lire le portrait</a>
+    <a class="btn ghost" href="#abonnement">Recevoir le numéro</a>
+  </div>
 </section>
 
-<!-- 03. LA RÉDACTION -->
-<section id="redaction">
-  <h2>La rédaction</h2>
-  <div class="rule"></div>
-
-  <a class="card feature" href="../../fiches/roxane.html">
-    <span class="role">Rédactrice en chef &amp; directrice artistique</span>
-    <span class="who">Lady Roxane Howard</span>
-    <span class="desc">Comtesse de Suffolk, dite <em>The Ice Queen</em>. Elle a racheté VIXEN à vingt-deux ans et en a fait le magazine que la haute société craint et lit en cachette. Exigeante jusqu'à l'obsession, elle laisse pourtant carte blanche à ses photographes.</span>
-    <span class="go">Voir la fiche →</span>
-  </a>
-
-  <div class="card">
-    <span class="role">La rédaction recrute</span>
-    <span class="who">Postes à pourvoir</span>
-    <span class="desc">Photographes, journalistes, stylistes, maquilleurs, assistants de rédaction… Ouvert aux propositions.</span>
+<!-- À LIRE -->
+<section class="feed">
+  <div class="sec-head"><h2>À lire cette semaine</h2><span>La sélection de la rédaction</span></div>
+  <div class="grid">
+    <article class="item" id="mode">
+      <div class="block b1"><span>01</span></div>
+      <div class="cat">Mode</div>
+      <h3>Le tailleur sans chemise, ou l'art de ne rien porter dessous</h3>
+      <p>Il a fait tourner les têtes dans plus d'un bal cet automne. Petite histoire d'une provocation qui n'en est plus vraiment une.</p>
+    </article>
+    <article class="item" id="nuit">
+      <div class="block b2"><span>02</span></div>
+      <div class="cat">La nuit</div>
+      <h3>Soho après minuit : les squats qui habillent Mayfair</h3>
+      <p>Des entrepôts de l'Est aux vitrines de Bond Street, nous avons suivi les créateurs que les maisons copient sans jamais les citer.</p>
+    </article>
+    <article class="item" id="societe">
+      <div class="block b3"><span>03</span></div>
+      <div class="cat">Société</div>
+      <h3>La Saison 2026, ou comment survivre à Almack's</h3>
+      <p>Bals, mariages arrangés et regards en coin : notre guide de survie pour une saison où l'on se marie plus vite qu'on ne se plaît.</p>
+    </article>
+    <article class="item" id="culture">
+      <div class="block b4"><span>04</span></div>
+      <div class="cat">Culture</div>
+      <h3>Notre-Dame, la rentrée et le public qui regarde au lieu d'écouter</h3>
+      <p>Le concert de rentrée était sublime. Dommage que la moitié de la nef soit venue pour être vue.</p>
+    </article>
   </div>
+</section>
+
+<!-- ARTICLE -->
+<section class="article" id="article">
+  <div class="kick">Behind the scenes · En couverture</div>
+  <h2>L'homme en blanc</h2>
+  <div class="byline">Les coulisses du shooting, minute par minute · Suite Arlington, The Ritz London · 16 septembre 2026</div>
+
+  <!-- Planche-contact -->
+  <div class="contact" aria-label="Planche-contact du shooting">
+    <div class="strip">
+      <figure class="fr f1"><img src="img/une-luke-harrison.jpg" alt=""><figcaption>12</figcaption><span class="mark x">×</span></figure>
+      <figure class="fr f2"><img src="img/une-luke-harrison.jpg" alt=""><figcaption>12A</figcaption></figure>
+      <figure class="fr f3"><img src="img/une-luke-harrison.jpg" alt=""><figcaption>13</figcaption><span class="mark x">×</span></figure>
+      <figure class="fr f4 pick"><img src="img/une-luke-harrison.jpg" alt="La photo retenue pour la une"><figcaption>13A</figcaption><span class="ring"></span><span class="note">la une !</span></figure>
+      <figure class="fr f5"><img src="img/une-luke-harrison.jpg" alt=""><figcaption>14</figcaption></figure>
+      <figure class="fr f6"><img src="img/une-luke-harrison.jpg" alt=""><figcaption>14A</figcaption><span class="mark q">?</span></figure>
+    </div>
+    <div class="film">VIXEN · HIVER 2026 · SUITE ARLINGTON · KODAK PORTRA 400 · ROLL 03</div>
+  </div>
+
+  <div class="shoot">
+    <!-- Carnet -->
+    <ol class="log">
+      <li><time>09:40</time><p>Ce que vous ne verrez jamais sur papier glacé : une suite du Ritz transformée en vestiaire de défilé. Portants dans l'entrée, palettes de maquillage sur la commode Louis XVI, câbles de projecteurs sous les tapis. Les chambres voisines servent de loges, et quelqu'un a déjà renversé de la poudre sur la moquette. On ne dira pas qui.</p></li>
+      <li><time>09:55</time><p>Petit miracle en coulisses : la star est arrivée avant nous. Installé devant les baies vitrées, jambe croisée, il laisse l'équipe faire sans regarder par-dessus son épaule. La maquilleuse nous l'a avoué plus tard : c'est la première fois de la saison qu'on ne lui arrache pas le pinceau des mains.</p></li>
+      <li class="said"><time>09:58</time><p>« Un peu moins de poudre, s'il te plaît. Je ne voudrais pas avoir l'air d'être passé sous un projecteur avant même le shooting. »<span class="aside">Sa seule exigence de la journée. Accordée.</span></p></li>
+      <li><time>10:00</time><p>Ding de l'ascenseur, claquement de talons : la rédactrice en chef est dans la place, un café presque froid à la main. Le gobelet finit dans la poubelle de l'entrée, et l'inspection commence. Lumières, portants, maquillage, tout y passe. Toute l'équipe retient son souffle. Lui sourit dans le miroir : si quelque chose clochait, elle l'aurait déjà vu.</p></li>
+      <li><time>10:20</time><p>Il fait trente degrés sous les projecteurs. La patronne ouvre elle-même une fenêtre sur Piccadilly et remonte ses manches, ce qui chez elle équivaut à un état d'urgence. Puis elle s'installe hors champ, jambes croisées, et lâche la phrase que tous les photographes rêvent d'entendre : carte blanche.</p></li>
+      <li class="said"><time>10:21</time><p>« Quant à l'innovation… je vais faire confiance à votre équipe. Mais je garderai votre proposition en tête. »<span class="aside">Traduction : peut-être la prochaine fois. On note.</span></p></li>
+      <li><time>10:30</time><p>Premier passage sous les projecteurs. Le photographe a à peine besoin de le placer. Un regard vers l'objectif, puis un autre, en coin, vers la rédactrice en chef. Dans la pièce, plus personne ne parle. Ceux qui étaient là vous le diront : c'est à ce moment-là que tout le monde a su.</p></li>
+      <li class="end"><time>Bouclage</time><p>Promesse tenue : la une est à lui.</p></li>
+    </ol>
+
+    <!-- Fiche stylisme -->
+    <aside class="look">
+      <div class="look-head">Fiche stylisme <span>Look n° 1</span></div>
+      <ul>
+        <li><b>Veste</b>Blanche, croisée, revers noirs</li>
+        <li><b>Chemise</b>Blanche, plastron plissé</li>
+        <li><b>Col</b>Nœud papillon blanc</li>
+        <li><b>Pantalon</b>Noir, taille haute</li>
+        <li><b>Souliers</b>Noirs, vernis</li>
+        <li><b>Boutonnière</b>Pivoine rose pâle, XXL</li>
+        <li><b>Taille</b>Seconde fleur, assortie</li>
+      </ul>
+      <div class="verdict"><span>Verdict de la rédaction</span>Sur un autre, ce serait un costume. Sur lui, c'est une évidence.</div>
+    </aside>
+  </div>
+</section>
+
+<!-- ÉDITO -->
+<section class="edito" id="edito">
+  <div class="kick">Lettre de la rédactrice en chef</div>
+  <h2>Les couronnes se fanent, le style reste.</h2>
+  <p>On nous invite partout, et je sais très bien pourquoi : personne n'a envie de lire son nom dans nos pages sans l'avoir choisi. Je ne m'en plains pas. C'est précisément pour cela que VIXEN existe.</p>
+  <p>Ce numéro d'hiver parle de ceux qui n'ont rien à prouver, et de tous ceux qui s'épuisent à essayer. Il parle des squats qui habillent Mayfair et de Mayfair qui fait semblant de ne pas le savoir. Il parle d'une saison où l'on danse encore, mais où la musique a changé.</p>
+  <p>Lisez-le comme vous voudrez. En cachette, de préférence : c'est comme ça que la moitié de Londres nous lit déjà.</p>
+  <a class="sig" href="../../fiches/roxane.html">Roxane Howard<span>Rédactrice en chef &amp; directrice artistique</span></a>
+</section>
+
+<!-- ILS PARLENT DE NOUS -->
+<section class="press">
+  <blockquote>« La gazette de caniveau Vixen. »</blockquote>
+  <cite>Lady Velvet, novembre 2026</cite>
+  <p>Merci pour la publicité.</p>
+</section>
+
+<!-- ABONNEMENT -->
+<section class="subscribe" id="abonnement">
+  <div>
+    <div class="kick">Abonnement</div>
+    <h2>Quatre numéros par an. Aucune excuse.</h2>
+    <p>Recevez VIXEN chez vous avant tout le monde, et notre lettre du dimanche : ce que l'on a vu, ce que l'on n'a pas encore le droit d'écrire.</p>
+  </div>
+  <form id="nl" onsubmit="return false">
+    <input type="email" placeholder="Votre adresse e-mail" aria-label="Adresse e-mail" required>
+    <button type="submit">S'abonner</button>
+    <p class="ok" hidden>Bienvenue chez VIXEN. Votre premier numéro est déjà en route.</p>
+  </form>
+</section>
+
+<!-- CARRIÈRES -->
+<section class="careers" id="carrieres">
+  <div class="kick">Carrières</div>
+  <h2>La rédaction recrute</h2>
+  <p>Photographes, journalistes, stylistes, maquilleurs, assistants de rédaction. Nous ne cherchons pas des CV, nous cherchons un regard. Écrivez à la rédaction, et surprenez-nous.</p>
 </section>
 
 </main>
 
-<footer><a class="back" href="../../index.html">← Accueil</a><span>Marylebone · Soho · VIXEN</span></footer>
-</div>
+<footer class="site">
+  <div class="logo">VIXEN</div>
+  <div class="cols">
+    <div><b>Le magazine</b><a href="#une">Le numéro</a><a href="#edito">L'édito</a><a href="#abonnement">Abonnement</a></div>
+    <div><b>Rubriques</b><a href="#mode">Mode</a><a href="#culture">Culture</a><a href="#societe">Société</a><a href="#nuit">La nuit</a></div>
+    <div><b>La maison</b><a href="../../fiches/roxane.html">La rédactrice en chef</a><a href="#carrieres">Carrières</a></div>
+  </div>
+  <div class="legal"><span>© VIXEN Media Ltd · Londres · 2026</span><a href="../../index.html">← Lords, Likes &amp; Letters</a></div>
+</footer>
+
 </body>
 </html>
