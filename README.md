@@ -1,13 +1,15 @@
 # Lords, Likes & Letters — Fiches RP
 
-Site des fiches de personnages, publié avec GitHub Pages.
+Site des fiches de personnages, cercles et entreprises du RP, publié avec GitHub Pages.
 
 ```
-index.html              page d'accueil
-adeline.html …          une page par personnage (contenu uniquement)
-assets/css/base.css     mise en page commune des fiches
-assets/css/<perso>.css  ambiance de chaque personnage
-assets/css/accueil.css  style de la page d'accueil
-assets/js/fiche.js      navigation entre les onglets (#onglet dans l'URL)
-assets/img/             images
+index.html                  page d'accueil
+fiches/                     une page par personnage (adeline, sabrina, caoimhe, roxane)
+cercles/                    cercles et groupes sociaux (bloomsbury, eiri-amach)
+entreprises/blackwater/     site de Blackwater & Co. (autonome : ses propres css/js/img)
+assets/css/base.css         mise en page commune des fiches et cercles
+assets/css/<page>.css       ambiance de chaque page
+assets/css/accueil.css      style de la page d'accueil
+assets/js/fiche.js          navigation entre les onglets (#onglet dans l'URL)
+assets/img/  assets/video/  images et vidéos
 ```
