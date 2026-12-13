@@ -1,0 +1,46 @@
+/* Theme : Vivienne Ashworth */
+:root{
+  --bg:#1d1719;
+  --paper:#fbf7f4;
+  --paper2:#f3ebe7;
+  --ink:#1d1719;
+  --ink-soft:#5c5155;
+  --accent:#a8485c;
+  --accent-soft:#e3c4ca;
+  --accent2:#a8485c;
+  --line:#e7dcd8;
+  --frame:#d9bfc4;
+  --muted:#8a7d81;
+  --head-bg:linear-gradient(180deg,#1d1719,#2a2023);
+  --head-ink:#f3ebe7;
+  --head-title:#fbf7f4;
+  --nav-bg:#f6efec;
+  --f-body:'Cormorant Garamond',Garamond,serif;
+  --f-head:'Cormorant Garamond',serif;
+  --f-title:'Italiana',serif;
+  --f-script:'Cormorant Garamond',serif;
+  --f-meta:'Inter',sans-serif;
+  --f-nav:'Inter',sans-serif;
+  --f-quote:'Cormorant Garamond',serif;
+  --title-weight:400;
+  --title-track:2px;
+  --kicker-style:normal;
+  --kicker-track:4px;
+  --kicker-case:uppercase;
+  --script-size:24px;
+  --nav-size:12px;
+  --nav-track:3px;
+  --nav-case:uppercase;
+  --num-style:italic;
+  --h2-weight:400;
+  --h2-track:1px;
+  --h2-case:none;
+  --h3-style:italic;
+  --h3-weight:500;
+  --h3-track:0;
+  --h3-case:none;
+  --dt-style:normal;
+  --dt-track:2px;
+  --dt-case:uppercase;
+}
+body{font-size:18.5px}h1{font-size:50px}h2{font-family:'Italiana',serif;font-size:32px}h3{font-size:23px}dt{font-family:'Inter',sans-serif;font-size:11.5px;padding-top:6px}.hand{color:#e3c4ca!important}.kicker{color:#e3c4ca}.meta{color:#cdb3b8}.card .who{font-size:21px}.chapter{font-family:'Inter',sans-serif}.seal svg{width:100%;height:100%;display:block}
