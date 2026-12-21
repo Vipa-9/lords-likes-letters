@@ -1,0 +1,46 @@
+/* Theme : Jimena Leonor de Medina Sidonia */
+:root{
+  --bg:#1a1112;
+  --paper:#fbf6ee;
+  --paper2:#f3e9da;
+  --ink:#22171a;
+  --ink-soft:#5e4f4d;
+  --accent:#7a2232;
+  --accent-soft:#d8b77a;
+  --accent2:#7a2232;
+  --line:#e8dccb;
+  --frame:#d8c29a;
+  --muted:#8a7a70;
+  --head-bg:linear-gradient(180deg,#2a1417,#1a1112);
+  --head-ink:#f3e9da;
+  --head-title:#fbf6ee;
+  --nav-bg:#f6eee2;
+  --f-body:'EB Garamond',Garamond,serif;
+  --f-head:'Playfair Display',serif;
+  --f-title:'Playfair Display',serif;
+  --f-script:'Playfair Display',serif;
+  --f-meta:'Inter',sans-serif;
+  --f-nav:'Inter',sans-serif;
+  --f-quote:'Playfair Display',serif;
+  --title-weight:400;
+  --title-track:0.5px;
+  --kicker-style:normal;
+  --kicker-track:4px;
+  --kicker-case:uppercase;
+  --script-size:22px;
+  --nav-size:12px;
+  --nav-track:3px;
+  --nav-case:uppercase;
+  --num-style:italic;
+  --h2-weight:400;
+  --h2-track:0;
+  --h2-case:none;
+  --h3-style:italic;
+  --h3-weight:400;
+  --h3-track:0;
+  --h3-case:none;
+  --dt-style:normal;
+  --dt-track:2px;
+  --dt-case:uppercase;
+}
+body{font-size:18.5px}h1{font-size:42px;font-style:italic}h2{font-size:30px}h3{font-size:22px}dt{font-family:'Inter',sans-serif;font-size:11.5px;padding-top:6px}.hand{color:#d8b77a!important}.kicker{color:#d8b77a}.meta{color:#cbb9a4}.card .who{font-size:20px}.chapter{font-family:'Inter',sans-serif}.seal svg{width:100%;height:100%;display:block}
