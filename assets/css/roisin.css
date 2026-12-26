@@ -1,0 +1,59 @@
+/* Theme : Roisin Kavanagh - noir, blanc casse, rouge */
+:root{
+  --bg:#0e0f10;
+  --paper:#f7f4ee;
+  --paper2:#eeeae1;
+  --ink:#17181a;
+  --ink-soft:#55534e;
+  --accent:#c8202b;
+  --accent-soft:#c9c3b6;
+  --accent2:#c8202b;
+  --line:#ddd7ca;
+  --frame:#c9c3b6;
+  --muted:#6f6b63;
+  --head-bg:#17181a;
+  --head-ink:#f7f4ee;
+  --head-title:#f7f4ee;
+  --nav-bg:#eeeae1;
+  --f-body:'Barlow',Arial,sans-serif;
+  --f-head:'Barlow Condensed','Arial Narrow',sans-serif;
+  --f-title:'Barlow Condensed','Arial Narrow',sans-serif;
+  --f-script:'Permanent Marker',cursive;
+  --f-meta:'Barlow',Arial,sans-serif;
+  --f-nav:'Barlow Condensed','Arial Narrow',sans-serif;
+  --f-quote:'Barlow Condensed','Arial Narrow',sans-serif;
+  --title-weight:700;
+  --title-track:1px;
+  --kicker-style:normal;
+  --kicker-track:3px;
+  --kicker-case:uppercase;
+  --script-size:20px;
+  --nav-size:15px;
+  --nav-track:1.5px;
+  --nav-case:uppercase;
+  --num-style:normal;
+  --h2-weight:700;
+  --h2-track:.5px;
+  --h2-case:uppercase;
+  --h3-style:normal;
+  --h3-weight:600;
+  --h3-track:.5px;
+  --h3-case:uppercase;
+  --dt-style:normal;
+  --dt-track:1px;
+  --dt-case:uppercase;
+}
+header{border-bottom:5px solid #c8202b;box-shadow:0 5px 0 #f7f4ee,0 8px 0 #17181a;margin-bottom:8px}
+h1{text-transform:uppercase;font-size:50px}
+.hand{color:#ff5b63;font-style:normal}
+.kicker{color:#c9c3b6}
+.meta{color:#c9c3b6}
+.seal svg{width:100%;height:100%;display:block}
+p{text-align:left;hyphens:manual}
+blockquote{font-size:26px;font-weight:500}
+.card .who{font-size:22px}
+.portrait{display:grid;grid-template-columns:300px 1fr;gap:28px;align-items:start}
+.portrait img{width:100%;height:auto;display:block;border:1px solid var(--line)}
+.photos{display:grid;grid-template-columns:1.543fr .856fr;gap:12px;margin:18px 0 8px}
+.photos img{width:100%;height:100%;object-fit:cover;display:block;border:1px solid var(--line)}
+@media (max-width:700px){.portrait,.photos{grid-template-columns:1fr}.photos img{height:auto}}

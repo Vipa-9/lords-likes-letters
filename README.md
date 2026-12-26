@@ -4,7 +4,7 @@ Site des fiches de personnages, cercles et entreprises du RP, publié avec GitHu
 
 ```
 index.html                  page d'accueil
-fiches/                     une page par personnage (adeline, sabrina, caoimhe, roxane)
+fiches/                     une page par personnage (adeline, caoimhe, jimena, roisin, roxane, sabrina, vivienne)
 cercles/                    cercles et groupes sociaux (bloomsbury, eiri-amach)
 entreprises/blackwater/     site de Blackwater & Co. (autonome : ses propres css/js/img)
 assets/css/base.css         mise en page commune des fiches et cercles
