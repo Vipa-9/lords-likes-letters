@@ -11,13 +11,13 @@ a.c .t{font-family:'Inter',sans-serif;font-size:10.5px;letter-spacing:3px;text-t
 a.c .n{font-size:30px;line-height:1.05;margin:8px 0 6px}
 a.c .q{font-style:italic;font-size:17px;opacity:.85}
 a.c::after{content:"→";position:absolute;top:18px;right:22px;font-family:'Inter',sans-serif;font-size:18px;opacity:.6}
-a.c.sab{background:linear-gradient(160deg,#2b4a3a,#1f3a2e);color:#f4efe4}.sab .t{color:#cbb27a}
-a.c.cao{background:linear-gradient(160deg,#1e211e,#0e0f0e);color:#ece4d4}.cao .t{color:#c98b3c}
-a.c.rox{background:#fbfaf8;color:#111}.rox .t{color:#c1121f}.rox .n{font-style:italic}
-a.c.ade{background:linear-gradient(160deg,#f6f0e2,#e9dfc9);color:#27304a}.ade .t{color:#a88a4e}
-a.c.jim{background:linear-gradient(160deg,#2a1417,#1a1112);color:#fbf6ee}.jim .t{color:#d8b77a}
-a.c.viv{background:linear-gradient(160deg,#2a2023,#1d1719);color:#fbf7f4}.viv .t{color:#e3c4ca}
-a.c.roi{background:linear-gradient(180deg,transparent 0 34%,#c8202b 34% 44%,#f7f4ee 44% 47%,transparent 47%),#17181a;color:#f7f4ee}.roi .t{color:#ff7a80}.roi .n{font-family:'Inter',sans-serif;font-weight:500;font-size:26px}
+a.c.sab{background:url(../img/sabrina-crest.png) center 14px/auto 122px no-repeat,url(../img/sabrina-carte.svg) center top/640px 400px no-repeat,linear-gradient(160deg,#2b4a3a,#1f3a2e);color:#f4efe4}.sab .t{color:#cbb27a}
+a.c.cao{background:url(../img/caoimhe-crest.png) center 20px/auto 112px no-repeat,url(../img/caoimhe-carte.svg) center top/640px 400px no-repeat,linear-gradient(160deg,#1e211e,#0e0f0e);color:#ece4d4}.cao .t{color:#c98b3c}
+a.c.rox{background:url(../img/roxane-carte.svg) center top/640px 400px no-repeat,#fbfaf8;color:#111}.rox .t{color:#c1121f}.rox .n{font-style:italic}
+a.c.ade{background:url(../img/adeline-carte.svg) center top/640px 400px no-repeat,linear-gradient(160deg,#f6f0e2,#e9dfc9);color:#27304a}.ade .t{color:#a88a4e}
+a.c.jim{background:url(../img/jimena-carte.svg) center top/640px 400px no-repeat,linear-gradient(160deg,#2a1417,#1a1112);color:#fbf6ee}.jim .t{color:#d8b77a}
+a.c.viv{background:url(../img/vivienne-carte.svg) center top/640px 400px no-repeat,linear-gradient(160deg,#2a2023,#1d1719);color:#fbf7f4}.viv .t{color:#e3c4ca}
+a.c.roi{background:url(../img/roisin-carte.svg) center top/640px 400px no-repeat,#17181a;color:#f7f4ee}.roi .t{color:#ff7a80}.roi .n{font-family:'Inter',sans-serif;font-weight:500;font-size:26px}
 a.c.mag{background:url(../img/maggie-carte.svg) center top/640px 400px no-repeat,linear-gradient(160deg,#1c2d48,#0f1a2c);color:#f8f7f1}.mag .t{color:#a9cdb4}
 footer{margin-top:60px;font-family:'Inter',sans-serif;font-size:11px;letter-spacing:3px;color:#6c665c;text-transform:uppercase}
 .part{width:100%;max-width:1040px;margin-top:56px}
