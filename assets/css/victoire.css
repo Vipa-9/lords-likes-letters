@@ -1,0 +1,57 @@
+/* Theme : Victoire Rosier - ocre de Grasse, terre cuite, olivier */
+:root{
+  --bg:#3a2119;
+  --paper:#fdf8f2;
+  --paper2:#f8ecdf;
+  --ink:#33201a;
+  --ink-soft:#6b5145;
+  --accent:#a8492f;
+  --accent-soft:#dfae8c;
+  --accent2:#5c6836;
+  --line:#ead8c6;
+  --frame:#dfae8c;
+  --muted:#7a6153;
+  --head-bg:radial-gradient(circle at 90% 10%,#fbe7cc 0,transparent 50%),linear-gradient(160deg,#f1d3b3,#e6b795);
+  --head-ink:#4a2418;
+  --head-title:#4a2418;
+  --nav-bg:#f8ecdf;
+  --f-body:'Crimson Pro',Georgia,serif;
+  --f-head:'Marcellus',Georgia,serif;
+  --f-title:'Marcellus',Georgia,serif;
+  --f-script:'Crimson Pro',Georgia,serif;
+  --f-meta:'Jost',sans-serif;
+  --f-nav:'Jost',sans-serif;
+  --f-quote:'Crimson Pro',Georgia,serif;
+  --title-weight:400;
+  --title-track:.5px;
+  --kicker-style:normal;
+  --kicker-track:3px;
+  --kicker-case:uppercase;
+  --script-size:22px;
+  --nav-size:14px;
+  --nav-track:.4px;
+  --nav-case:none;
+  --num-style:normal;
+  --h2-weight:400;
+  --h2-track:0;
+  --h2-case:none;
+  --h3-style:normal;
+  --h3-weight:400;
+  --h3-track:0;
+  --h3-case:none;
+  --dt-style:normal;
+  --dt-track:0;
+  --dt-case:none;
+}
+body{font-size:18px}
+.kicker{font-family:'Jost',sans-serif;font-size:12px;color:#7d3320}
+.hand{color:#4f5a2c}
+.meta{color:#5f3a2a;letter-spacing:2px}
+.seal svg{width:100%;height:100%;display:block}
+.card .who{font-weight:400}
+.duo b{font-weight:400}
+.vignette{float:right;width:236px;height:auto;margin:6px 0 12px 22px;border:1px solid var(--line)}
+@media (max-width:700px){body{font-size:17px}.vignette{float:none;display:block;margin:0 auto 14px}}
+.trois{grid-template-columns:repeat(3,1fr);clear:both;margin-top:20px}
+.trois img{aspect-ratio:3/4;object-position:50% 20%}
+@media (max-width:700px){.trois img,.trois img:first-child{height:auto}}
